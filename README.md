@@ -1,0 +1,18 @@
+# Mostly Fish
+
+A small sad fishing game. Catch clay sea monsters, keep them in a tank, and lose them at the casino. Alone, or with up to 8 in one bay.
+
+![The title screen](title.png)
+
+**To play:** get `Install.Mostly.Fish.bat` from the [latest release](https://github.com/blarossa/mostly-fish/releases/latest), put it in the folder where you want the game, and open it.
+It downloads the game (about 3.5 GB), checks it, and unpacks it into a folder called `Mostly Fish`. Then open `MostlyFish.exe` in there.
+
+Windows 10 or 11, 64 bit. Have about 11 GB free while it installs; the game itself takes about 4 GB.
+
+Windows may warn about the installer or the game, because they are not signed: More info, then Run anyway.
+
+**With friends:** everybody starts Steam first, then the game. One person picks OPEN ON STEAM, the others FIND A FRIEND'S BAY. You need to be friends on Steam, and everybody needs the same version of the game. Steam will say you are playing "Spacewar", which is Valve's test game.
+
+`HOW TO PLAY.txt` in the game folder explains the rest.
+
+The `MostlyFish.part` files of a release are the game in pieces, for the installer. They are of no use by themselves.
