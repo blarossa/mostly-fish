@@ -5,11 +5,11 @@ A small sad fishing game. Catch clay sea monsters, keep them in a tank, and lose
 ![The title screen](title.png)
 
 **To play:** get `Install.Mostly.Fish.bat` from the [latest release](https://github.com/blarossa/mostly-fish/releases/latest), put it in the folder where you want the game, and open it.
-It downloads the game (about 4.7 GB), checks it, and unpacks it into a folder called `Mostly Fish`. Then open `MostlyFish.exe` in there.
+It downloads the game (about 6.3 GB), checks it, and unpacks it into a folder called `Mostly Fish`. Then open `MostlyFish.exe` in there.
 
-Windows 10 or 11, 64 bit. Have about 15 GB free while it installs; the game itself takes about 5 GB.
+Windows 10 or 11, 64 bit. Have about 20 GB free while it installs; the game itself takes about 6.5 GB.
 
-**To update:** get the new installer, put it next to your old `Mostly Fish` folder and open it. Your save stays.
+**To update:** get the new installer, put it next to your old `Mostly Fish` folder and open it. Your save stays, except with release 9: there everybody starts again, and the old save is kept next to the new one as `MostlyFish_season0.sav`.
 
 Windows may warn about the installer or the game, because they are not signed: More info, then Run anyway.
 
